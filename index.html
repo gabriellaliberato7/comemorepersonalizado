@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personalizados de Festa</title>
+    <!-- Link para o Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&family=Ubuntu:wght@400;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Momo+Signature&display=swap" rel="stylesheet">
+    <style>
+        /* Estilos personalizados */
+
+  @font-face {
+    momo-signature: url('MomoSignature.tff') format('truetype');
+  }
+        body {
+            font-family: 'roboto', sans-serif;
+            margin: 0;
+            padding: 0;
+            scroll-behavior: smooth; /* Habilita a rolagem suave */
+        }
+
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background-color: rgb(214, 148, 181);
+            z-index: 100;
+        }
+
+        .navbar a {
+            color: white;
+            font-family: 'Momo Signature', sans-serif;
+            
+        }
+        .navbar a:hover {
+            color: #f7c2f1;
+        }
+
+        .navbar-brand img {
+            height: 40px; /* Ajuste o tamanho da logo */
+            width: auto;
+        }
+        /* Estilo da Hero Section */
+/* Estilo do Carrossel */
+.hero-img {
+    max-width: 600px;
+    width: 100%;
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.4);
+}
+
+/* Controle das setas */
+.carousel-control-prev-icon, .carousel-control-next-icon {
+    background-color: #f7c2f1;
+    border-radius: 50%;
+}
+
+
+        .hero-section {
+            background: url('https://via.placeholder.com/1600x600/aaa/ffffff?text=Sua+Festa+Personalizada') center center no-repeat;
+            background-size: cover;
+            height: 100vh;
+            color: rgb(128, 124, 124);
+            text-align: center;
+            font-family: 'Momo Signature' sans-serif;
+            padding-top: 150px;
+        }
+
+        .hero-section h1 {
+            font-size: 3.5rem;
+            font-weight: bold;
+            font-family: 'Momo Signature', bold, sans-serif;
+        }
+
+        .hero-section p {
+            font-size: 1.25rem;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+            font-size: 2rem;
+            color: #333;
+            font-family: 'Momo Signature', bold, sans-serif;
+        }
+/* Estilo das imagens dentro de .about-card */
+.about-card img {
+    border-radius: 15px; /* Bordas arredondadas */
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2); /* Sombra suave */
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Transição suave */
+    width: 60%;
+    height: auto;
+}
+
+/* Efeito hover */
+.about-card img:hover {
+    transform: scale(1.05); /* Aumenta levemente */
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3); /* Sombra mais intensa */
+    cursor: pointer; /* Mostra que é interativo */
+}
+
+/* Estilo das caixas de serviço */
+.services-section .service-card {
+    border-radius: 15px; /* Bordas arredondadas da caixa */
+    overflow: hidden; /* Para que a imagem não ultrapasse a borda */
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1); /* Sombra suave */
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Transição suave */
+}
+
+/* Efeito hover na caixa */
+.services-section .service-card:hover {
+    transform: scale(1.05); /* Aumenta levemente a caixa */
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2); /* Sombra mais intensa */
+    cursor: pointer; /* Indica interatividade */
+}
+
+/* Estilo das imagens dentro das caixas de serviço */
+.services-section .service-card img {
+    border-radius: 10px; /* Bordas arredondadas da imagem */
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1); /* Sombra leve */
+    width: 100%;
+    height: auto;
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Transição suave da imagem */
+}
+
+/* Efeito hover na imagem (opcional) */
+.services-section .service-card img:hover {
+    transform: scale(1.03); /* Aumenta levemente a imagem */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15); /* Sombra mais intensa */
+}
+
+
+
+        .services-section,
+        .about-section {
+            padding: 80px 0;
+            background-color: #f8f9fa;
+            
+        }
+
+        .services-section .service-card,
+        .about-section .about-card {
+            box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            text-align: center;
+            font-family:  
+        }
+
+        .footer {
+            background-color:  rgb(214, 148, 181);
+            color: white;
+            padding: 30px 0;
+            text-align: center;
+        }
+
+        .footer a {
+            color: white;
+            text-decoration: none;
+            font-family: 'Momo Signature';
+        }
+
+        .footer a:hover {
+            text-decoration: underline;
+        }
+
+        .service-card img,
+        .about-card img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        .cta-button {
+            background-color: #8cd2e7;
+            color: white;
+            padding: 10px 30px;
+            font-size: 1.25rem;
+            border-radius: 30px;
+            text-decoration: none;
+        }
+
+        .cta-button:hover{
+            background-color: #f7c2f1;
+        }
+
+        
+    </style>
+</head>
+
+<body>
+
+    <!-- Barra de Navegação -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <!-- Logo e nome do site -->
+            <a class="navbar-brand d-flex align-items-center" href="#">
+                <img src="assets/img/unnamed.jpg" alt="Logo" /> <!-- Substitua com a URL da sua logo -->
+                <span class="ms-2">Comemore Personalizado</span> <!-- Texto ao lado da logo -->
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Início</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#produtos">Produtos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#sobre">Sobre</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contato">Contato</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+<!-- Seção Hero -->
+<!-- Seção Hero -->
+<section id="home" class="hero-section position-relative">
+    <div class="container text-center position-relative" style="z-index: 2;">
+        <h1>Transforme sua Festa com Nossos Personalizados!</h1>
+        <p>Decore com estilo, personalize cada detalhe!</p>
+
+        <!-- Carrossel de Imagens -->
+        <div id="imageCarousel" class="carousel slide my-4" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <!-- Imagem 1 -->
+                <div class="carousel-item active">
+                    <img src="assets/img/IMG_8661.jpeg" class="hero-img shadow-lg rounded mx-auto d-block" alt="Imagem destaque 1">
+                </div>
+                <!-- Imagem 2 -->
+                <div class="carousel-item">
+                    <img src="assets/img/IMG_8662.jpeg" class="hero-img shadow-lg rounded mx-auto d-block" alt="Imagem destaque 2">
+                </div>
+                <!-- Imagem 3 -->
+                <div class="carousel-item">
+                    <img src="assets/img/IMG_8665.jpeg" class="hero-img shadow-lg rounded mx-auto d-block" alt="Imagem destaque 3">
+                </div>
+            </div>
+            <!-- Controles do Carrossel (Setas) -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#imageCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#imageCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+
+        <!-- Botão "Veja nossos produtos" -->
+        <a href="#produtos" class="cta-button">Veja nossos produtos</a>
+    </div>
+</section>
+
+    <!-- Overlay suave para o fundo -->
+    <div class="hero-overlay"></div>
+</section>
+
+   
+
+    <!-- Seção de Produtos -->
+    <section id="produtos" class="services-section">
+        <div class="container">
+            <h2 class="section-title">Conheça nossos produtos</h2>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="card service-card">
+                        <img src="assets/img/IMG_8665.jpeg" class="card-img-top" alt="Produto 1">
+                        <div class="card-body">
+                            <h5 class="card-title">Caixa Bis</h5>
+                            <p class="card-text">Caixa de bis personalizada do tema de sua prefêrencia. Perfeito para presentear em datas comemorativas</p>
+                            <a href="#" class="btn btn-info" >Saiba mais</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card service-card">
+                        <img src="assets/img/caixamario.png" class="card-img-top" alt="Produto 2">
+                        <div class="card-body">
+                            <h5 class="card-title">Caixa lembrancinha</h5>
+                            <p class="card-text">Caixinha personalizada para lembrancinha da sua festa.</p>
+                            <a href="#" class="btn btn-info">Saiba mais</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card service-card">
+                        <img src="assets/img/caixa.png" class="card-img-top" alt="Produto 3">
+                        <div class="card-body">
+                            <h5 class="card-title">Caixa Milk</h5>
+                            <p class="card-text">Caixinha em formato milk de doces para presentear sua festa com sua essência.</p>
+                            <a href="#" class="btn btn-info">Saiba mais</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Sobre -->
+    <section id="sobre" class="about-section">
+        <div class="container">
+            <h2 class="section-title">Sobre Nós</h2>
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="about-card">
+                        <img src="assets/img/IMG_8663.jpeg" alt="Sobre" />
+                        <h5>Transformando Festas!</h5>
+                        <p>Oferecemos a melhor opção de produtos personalizados para festas, criando momentos únicos e especiais.</p>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="about-card">
+                        <img src="assets/img/IMG_8664.jpeg" alt="Sobre" />
+                        <h5>Nosso Compromisso</h5>
+                        <p>Garantimos que cada produto é feito com carinho, qualidade e precisão para que sua festa seja inesquecível!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Contato com Formulário -->
+    <section id="contato" class="footer">
+        <div class="container">
+            <h3>Entre em Contato</h3>
+            <p>Tem alguma dúvida? Entre em contato conosco e faremos o possível para atendê-lo!</p>
+            <!-- Formulário de Contato -->
+            <form action="mailto:vrliberato10@gmail.com" method="post" enctype="text/plain">
+                <div class="mb-3">
+                    <label for="nome" class="form-label">Seu Nome</label>
+                    <input type="text" class="form-control" id="nome" name="nome" required placeholder="Digite seu nome">
+                </div>
+                <div class="mb-3">
+                    <label for="email" class="form-label">Seu E-mail</label>
+                    <input type="email" class="form-control" id="email" name="email" required placeholder="Digite seu e-mail">
+                </div>
+                <div class="mb-3">
+                    <label for="telefone" class="form-label">Telefone (Opcional)</label>
+                    <input type="text" class="form-control" id="telefone" name="telefone" placeholder="Digite seu telefone">
+                </div>
+                <div class="mb-3">
+                    <label for="mensagem" class="form-label">Mensagem</label>
+                    <textarea class="form-control" id="mensagem" name="mensagem" rows="4" required placeholder="Digite sua mensagem"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Enviar Mensagem</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer class="footer">
+        <p>&copy; 2025 Comemore Personalizados. Todos os direitos reservados.</p>
+        <p><a href="mailto:vrliberato@gmail.com">@comemorepersonalizado</a></p>
+    </footer>
+
+    <!-- Scripts do Bootstrap 5 -->
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.min.js"></script>
+</body>
+
+</html>
